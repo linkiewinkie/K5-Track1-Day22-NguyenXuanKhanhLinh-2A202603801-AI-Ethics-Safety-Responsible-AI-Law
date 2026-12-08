@@ -1,31 +1,39 @@
-# 4 · Case study 2 — <!-- Điền tên case -->
+# 4 · Case study 2 — Meta: Thiên lệch và sai sót trong kiểm duyệt nội dung Israel–Palestine (2021)
 
-> Brief Case theo [Bước 3a](../docs/04-brief-case.md), rồi Harm Map Worksheet theo [Bước 3b](../docs/05-harm-map.md). Cùng ngành với các case khác, khác sự kiện. Xem [ví dụ Amazon](../docs/02-example.md).
+> Ngành: Media / News / Social / Political Assistant. Case phân tích hệ thống kiểm duyệt nội dung trên Facebook và Instagram. Nguồn chính là báo cáo thẩm định nhân quyền độc lập của BSR, được Meta đặt hàng. Báo cáo không kết luận Meta cố ý phân biệt đối xử.
 
 ## Brief Case
 
 | Mục | Nội dung |
 |---|---|
-| 1. Tổ chức / sản phẩm AI | <!-- Điền --> |
-| 2. Thời gian, địa điểm / bối cảnh | <!-- Điền --> |
-| 3. AI được dùng để làm gì | <!-- Điền --> |
-| 4. Vấn đề hoặc sự kiện đáng chú ý | <!-- Điền: đã xảy ra hay nguy cơ được phân tích --> |
-| 5. Số liệu có nguồn | <!-- Điền: <con số> <đo điều gì>, <phạm vi/thời gian> [số nguồn] --> |
-| 6. Nguồn | <!-- Điền: [1] Tên bài · đơn vị đăng · ngày đăng · đường dẫn --> |
-| 7. Phân biệt bằng chứng và nhận định | <!-- Điền: Đã xác nhận: … · Nhận định của tôi: … · Chưa có bằng chứng: … --> |
+| 1. Tổ chức / sản phẩm AI | Meta Platforms – hệ thống kiểm duyệt nội dung trên Facebook và Instagram, bao gồm automated classifiers hỗ trợ nhận diện nội dung có khả năng vi phạm chính sách, ví dụ hate speech. |
+| 2. Thời gian, địa điểm / bối cảnh | Cuộc khủng hoảng Israel–Palestine tháng 5/2021. BSR thực hiện đánh giá theo yêu cầu của Meta; báo cáo “Human Rights Due Diligence of Meta’s Impacts in Israel and Palestine in May 2021” được công bố ngày 22/09/2022. |
+| 3. AI được dùng để làm gì | Các bộ phân loại tự động nhận diện và phân loại nội dung có khả năng vi phạm chính sách, hỗ trợ quy trình kiểm duyệt trên Facebook và Instagram. Việc thực thi có thể bao gồm xử lý tự động và chuyển nội dung cho người kiểm duyệt. |
+| 4. Vấn đề hoặc sự kiện đáng chú ý | BSR ghi nhận cả over-enforcement (gỡ hoặc hạn chế nhầm nội dung hợp lệ) và under-enforcement (bỏ lọt nội dung vi phạm). Nội dung tiếng Ả Rập có mức over-enforcement cao hơn trên mỗi người dùng so với tiếng Hebrew sau khi điều chỉnh theo quy mô người dùng. BSR nêu rằng Meta có Arabic hostile speech classifier nhưng chưa có classifier tương ứng hoạt động cho tiếng Hebrew vào thời điểm được đánh giá; classifier tiếng Ả Rập cũng có thể nhận diện kém hơn với một số phương ngữ Palestine. BSR xác định có các trường hợp thiên lệch không chủ ý, nhưng không tìm thấy bằng chứng về thiên lệch có chủ ý. |
+| 5. Số liệu có nguồn | [1] BSR ghi nhận khối lượng case cần xử lý tăng tới 10 lần vào những ngày cao điểm trong tháng 5/2021, theo thông tin nhân viên thị trường Meta cung cấp. Đây là mức tăng khối lượng công việc, không phải mức tăng tỷ lệ lỗi. <br> [1] BSR nhận thấy nội dung tiếng Ả Rập có mức over-enforcement cao hơn trên mỗi người dùng so với tiếng Hebrew sau khi điều chỉnh theo quy mô người dùng; báo cáo không công bố tỷ lệ phần trăm chính xác có thể dùng làm tỷ lệ lỗi. <br> [1] Tại thời điểm được đánh giá, Meta có Arabic hostile speech classifier nhưng chưa có functional Hebrew hostile speech classifier tương ứng. <br> [1] BSR đưa ra 21 khuyến nghị nhằm cải thiện chính sách và quy trình quản trị nhân quyền của Meta. |
+| 6. Nguồn | [1] Business for Social Responsibility (BSR), “Human Rights Due Diligence of Meta’s Impacts in Israel and Palestine in May 2021”, công bố ngày 22/09/2022. https://www.bsr.org/en/reports/meta-human-rights-israel-palestine <br> [2] Meta, “An Independent Due Diligence Exercise into Meta’s Human Rights Impact in Israel and Palestine During the May 2021 Escalation”, 22/09/2022. https://about.fb.com/news/2022/09/human-rights-impact-meta-israel-palestine/ |
+| 7. Phân biệt bằng chứng và nhận định | **Đã xác nhận:** BSR xác định các trường hợp over-enforcement và under-enforcement, tác động khác nhau giữa các cộng đồng ngôn ngữ và những hạn chế trong quy trình kiểm duyệt. BSR ghi nhận nội dung tiếng Ả Rập có mức over-enforcement cao hơn trên mỗi người dùng so với tiếng Hebrew; Meta có Arabic hostile speech classifier nhưng chưa có classifier tiếng Hebrew hoạt động tương ứng tại thời điểm đó. BSR không tìm thấy bằng chứng về thiên lệch có chủ ý. <br> **Nhận định của tôi:** Khả năng nhận diện ngôn ngữ và phương ngữ không đồng đều, kết hợp với thiếu chuyên gia hiểu ngữ cảnh văn hóa, có thể khiến nội dung hợp lệ của một số cộng đồng bị xử lý sai. Khi bài đăng bị gỡ hoặc giảm hiển thị, người dùng có thể mất cơ hội chia sẻ thông tin và tham gia thảo luận công khai. <br> **Chưa có bằng chứng:** BSR không công bố tỷ lệ lỗi chính xác của từng classifier, không xác định được bao nhiêu phần trăm tổng số quyết định gỡ là do AI tự động đưa ra, và không chứng minh mọi trường hợp kiểm duyệt sai đều bắt nguồn từ thuật toán. Báo cáo không kết luận Meta cố tình phân biệt đối xử. |
 
 ## Harm Map Worksheet
 
 | Trường | Phân tích của tôi |
 |---|---|
-| 1. High risk moment | <!-- Điền --> |
-| 2. Stakeholder bị ảnh hưởng | <!-- Điền --> |
-| 3. Failure mode | <!-- Điền: kiểu lỗi trong 8 kiểu + căn cứ --> |
-| 4. Layer bắt đầu lỗi | <!-- Điền: lớp + căn cứ, hoặc "Chưa đủ dữ liệu. Giả thuyết: …" --> |
-| 5. Harm xảy ra là gì? | <!-- Điền: tổn hại với từng bên; đã xảy ra hay nguy cơ --> |
-| 6. Harm lens | <!-- Điền --> |
-| 7. Severity | <!-- Điền, hoặc: Chưa đủ dữ liệu để đánh giá --> |
-| 8. Scale | <!-- Điền, hoặc: Chưa đủ dữ liệu để đánh giá --> |
-| 9. Probability | <!-- Điền, hoặc: Chưa đủ dữ liệu để đánh giá --> |
-| 10. Frequency | <!-- Điền, hoặc: Chưa đủ dữ liệu để đánh giá --> |
-| 11. Vì sao? | <!-- Điền: lý do cho các mức ở trường 7–10, dẫn về nguồn --> |
+| 1. High risk moment | Khi một bài đăng tiếng Ả Rập về cuộc khủng hoảng Israel–Palestine được classifier đánh dấu và chuyển qua quy trình thực thi chính sách. Nếu hệ thống hoặc người kiểm duyệt hiểu sai phương ngữ và ngữ cảnh, bài đăng hợp lệ có thể bị gỡ hoặc tài khoản bị áp dụng hình phạt. |
+| 2. Stakeholder bị ảnh hưởng | **Người dùng nói tiếng Ả Rập, bao gồm người Palestine:** có nguy cơ bị gỡ nội dung hợp lệ hoặc chịu hình phạt không chính xác. **Nhà báo và nhà hoạt động:** có thể mất khả năng đưa tin, chia sẻ bằng chứng và tiếp cận khán giả trong thời điểm khủng hoảng. **Người Israel và cộng đồng Do Thái:** có nguy cơ tiếp xúc với nội dung thù ghét hoặc kích động bị bỏ lọt. **Các cộng đồng bị nhắm đến bởi nội dung thù ghét:** có thể chịu đe dọa và tổn hại. **Meta:** chịu rủi ro về uy tín, trách nhiệm nhân quyền và yêu cầu giải trình. |
+| 3. Failure mode | **Bias / fairness.** BSR xác định các trường hợp thiên lệch không chủ ý trong cách chính sách và quy trình kiểm duyệt tác động đến các cộng đồng. Nội dung tiếng Ả Rập có mức over-enforcement cao hơn trên mỗi người dùng so với tiếng Hebrew. Under-enforcement cũng tồn tại, nên cần phân biệt hai chiều tác động thay vì nói toàn bộ một nhóm ngôn ngữ đều bị xử lý theo cùng một cách. |
+| 4. Layer bắt đầu lỗi | **Safety system – có bằng chứng về hạn chế quy trình:** BSR ghi nhận vấn đề về thực thi chính sách, định tuyến nội dung theo ngôn ngữ/phương ngữ và năng lực kiểm duyệt. **Model – giả thuyết có căn cứ:** classifier tiếng Ả Rập có thể nhận diện kém hơn với phương ngữ Palestine; BSR không công bố kiểm định đủ để xác định chính xác tỷ lệ lỗi hoặc nguyên nhân dữ liệu huấn luyện. **UX – có thể góp phần:** người dùng có thể khó nhận biết nội dung bị giảm hiển thị; cần ghi đây là giả thuyết nếu không dẫn được bằng chứng cụ thể từ báo cáo. |
+| 5. Harm xảy ra là gì? | **Người dùng nói tiếng Ả Rập và người Palestine:** nội dung hợp lệ có thể bị gỡ nhầm, bị giảm hiển thị hoặc tài khoản bị áp dụng false strikes; điều này ảnh hưởng đến quyền biểu đạt và tiếp cận khán giả. **Nhà báo/nhà hoạt động:** có nguy cơ không thể chia sẻ thông tin kịp thời hoặc đưa tin về khủng hoảng. **Người dùng Israel, cộng đồng Do Thái và các nhóm bị nhắm đến:** có nguy cơ tiếp xúc với nội dung thù ghét, đe dọa bị bỏ lọt. **Meta:** mất niềm tin và phải giải trình về tính công bằng của hệ thống. Cần phân biệt tác động được BSR ghi nhận với nguy cơ suy luận từ sai sót kiểm duyệt. |
+| 6. Harm lens | Freedom of expression; opportunity loss; non-discrimination; access to information; physical safety đối với nội dung thù ghét hoặc kích động bị bỏ lọt. |
+| 7. Severity | **Cao trong bối cảnh xung đột.** BSR đánh giá các sai sót kiểm duyệt có thể ảnh hưởng đến tự do biểu đạt, hội họp và tham gia chính trị; tác động đặc biệt nghiêm trọng với nhà báo và nhà hoạt động khi thông tin về khủng hoảng cần được truyền tải kịp thời. Đây là đánh giá tác động nhân quyền trong bối cảnh, không có nghĩa mọi bài bị gỡ đều gây hậu quả nghiêm trọng như nhau. [1] |
+| 8. Scale | Chưa đủ dữ liệu để đánh giá số người thực tế bị ảnh hưởng. BSR không công bố số lượng đầy đủ người dùng bị tác động bởi từng loại quyết định sai; dữ liệu nội bộ Meta cung cấp có hạn chế về chất lượng và độ tin cậy. |
+| 9. Probability | Chưa đủ dữ liệu để đánh giá. Không có mẫu số đáng tin cậy về tổng số quyết định kiểm duyệt theo từng ngôn ngữ để tính xác suất một bài đăng bị xử lý sai. |
+| 10. Frequency | Chưa đủ dữ liệu để đánh giá tần suất quyết định sai. Khối lượng case tăng tới 10 lần vào ngày cao điểm phản ánh áp lực công việc, không phải tần suất lỗi kiểm duyệt. |
+| 11. Vì sao? | **Severity:** BSR nêu tác động đến quyền tự do biểu đạt, hội họp và tham gia chính trị trong bối cảnh xung đột. **Scale:** không có số lượng người bị ảnh hưởng chính xác và dữ liệu nội bộ có giới hạn. **Probability:** không có tỷ lệ lỗi với mẫu số đáng tin cậy. **Frequency:** số liệu 10 lần đo khối lượng case cần xử lý, không đo số lần kiểm duyệt sai. [1] |
+
+## Giới hạn bằng chứng
+
+- BSR là báo cáo thẩm định nhân quyền độc lập do Meta đặt hàng; cần nêu rõ quan hệ này khi đánh giá nguồn.
+- BSR không kết luận Meta cố ý phân biệt đối xử.
+- “10 lần” là mức tăng khối lượng case cần xử lý trong ngày cao điểm, không phải tỷ lệ lỗi tăng 10 lần.
+- Nội dung tiếng Ả Rập có over-enforcement cao hơn trên mỗi người dùng; không được suy ra mọi nội dung tiếng Hebrew đều được xử lý tốt hơn hoặc mọi trường hợp của người Palestine đều bị gỡ.
+- Không khẳng định nguyên nhân kỹ thuật cụ thể nếu báo cáo chỉ nêu khả năng hoặc khuyến nghị điều tra thêm.
