@@ -88,15 +88,17 @@ Giờ tính từ lúc bắt đầu thực hành; trên lịch của slide (trang
 
 ## 1. Thông tin đầu bài
 
-- Họ và tên: <!-- Điền -->
-- Mã học viên: <!-- Điền -->
-- Lớp: <!-- Điền -->
-- Ngành đã chọn: <!-- Chọn đúng một: HR / tuyển dụng · Giáo dục / AI tutor · Y tế / symptom checker / health assistant · Mobility / autonomous driving · Media / news / social / political assistant · Content creator -->
+- Họ và tên: Nguyễn Xuân Khánh Linh
+- Mã học viên: 2A202603801
+- Lớp: Track 1
+- Ngành đã chọn: Media / News / Social / Political Assistant
+
+**Phạm vi case đã chọn:** rủi ro từ hệ thống đề xuất và kiểm duyệt nội dung trên mạng xã hội.
 
 | Mục | File |
 |---|---|
 | 2. Industry Risk Snapshot | [`ngay-22/2-industry-snapshot.md`](ngay-22/2-industry-snapshot.md) |
-| 3. Case study 1 | [`ngay-22/3-case-1.md`](ngay-22/3-case-1.md) |
-| 4. Case study 2 | [`ngay-22/4-case-2.md`](ngay-22/4-case-2.md) |
-| 5. Case study 3 (nếu có) | [`ngay-22/5-case-3.md`](ngay-22/5-case-3.md) |
+| 3. Case study 1 – TikTok: đề xuất nội dung sức khỏe tinh thần có khả năng gây hại | [`ngay-22/3-case-1.md`](ngay-22/3-case-1.md) |
+| 4. Case study 2 – Meta: over-enforcement và under-enforcement trong kiểm duyệt | [`ngay-22/4-case-2.md`](ngay-22/4-case-2.md) |
+| 5. Case study 3 – Facebook Myanmar: đề xuất trang có nội dung vi phạm | [`ngay-22/5-case-3.md`](ngay-22/5-case-3.md) |
 | 6. Bảng tổng hợp ngắn của cả bàn | [`ngay-22/6-bang-tong-hop-ban.md`](ngay-22/6-bang-tong-hop-ban.md) |
