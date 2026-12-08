@@ -3,11 +3,7 @@
 > Tổng hợp từ repo của các thành viên bàn 2. Phần A lấy thông tin ngành và case 1 của từng thành viên theo hướng dẫn Lab; phần B là kết luận so sánh bốn ngành. Các kết luận dưới đây là bản tổng hợp để nhóm rà soát và xác nhận trước khi nộp.
 
 - Bàn số: **Bàn 2**
-- Thành viên và ngành:
-  - Nguyễn Xuân Khánh Linh — Media / News / Social / Political Assistant
-  - Đặng Minh Thu — Giáo dục / AI tutor
-  - Nguyễn Văn Ba — Y tế / symptom checker / health assistant
-  - Đỗ Thị Thanh Bình — Mobility / autonomous driving
+- Thành viên và ngành: Nguyễn Xuân Khánh Linh — Media / News / Social / Political Assistant; Đặng Minh Thu — Giáo dục / AI tutor; Nguyễn Văn Ba — Y tế / symptom checker / health assistant; Đỗ Thị Thanh Bình — Mobility / autonomous driving.
 
 ## A · Tổng hợp theo ngành
 
