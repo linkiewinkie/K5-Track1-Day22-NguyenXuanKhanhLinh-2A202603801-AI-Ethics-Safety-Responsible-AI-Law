@@ -1,31 +1,38 @@
-# 3 · Case study 1 — <!-- Điền tên case -->
+# 3 · Case study 1 — TikTok: Rabbit Hole Effect và nội dung sức khỏe tinh thần (2023)
 
-> Brief Case theo [Bước 3a](../docs/04-brief-case.md), rồi Harm Map Worksheet theo [Bước 3b](../docs/05-harm-map.md). Cùng ngành với các case khác, khác sự kiện. Xem [ví dụ Amazon](../docs/02-example.md).
+> Ngành: Media / News / Social / Political Assistant. Case phân tích hệ thống đề xuất nội dung trên TikTok. Nguồn chính là báo cáo kiểm toán của Amnesty International; kết quả tài khoản mô phỏng không đại diện cho toàn bộ người dùng TikTok.
 
 ## Brief Case
 
 | Mục | Nội dung |
 |---|---|
-| 1. Tổ chức / sản phẩm AI | <!-- Điền --> |
-| 2. Thời gian, địa điểm / bối cảnh | <!-- Điền --> |
-| 3. AI được dùng để làm gì | <!-- Điền --> |
-| 4. Vấn đề hoặc sự kiện đáng chú ý | <!-- Điền: đã xảy ra hay nguy cơ được phân tích --> |
-| 5. Số liệu có nguồn | <!-- Điền: <con số> <đo điều gì>, <phạm vi/thời gian> [số nguồn] --> |
-| 6. Nguồn | <!-- Điền: [1] Tên bài · đơn vị đăng · ngày đăng · đường dẫn --> |
-| 7. Phân biệt bằng chứng và nhận định | <!-- Điền: Đã xác nhận: … · Nhận định của tôi: … · Chưa có bằng chứng: … --> |
+| 1. Tổ chức / sản phẩm AI | TikTok – hệ thống đề xuất nội dung (recommendation system) trên trang For You. |
+| 2. Thời gian, địa điểm / bối cảnh | Amnesty International và các đối tác thực hiện nghiên cứu trong giai đoạn 2022–2023; kiểm toán kỹ thuật có các thử nghiệm tại Mỹ, Kenya và Philippines. Báo cáo “Driven into the Darkness” được công bố ngày 07/11/2023. |
+| 3. AI được dùng để làm gì | Hệ thống đề xuất phân tích tín hiệu tương tác và sở thích để xếp hạng, cá nhân hóa video trên For You. Mục tiêu sản phẩm là giúp người dùng khám phá nội dung phù hợp và duy trì trải nghiệm tương tác. |
+| 4. Vấn đề hoặc sự kiện đáng chú ý | Amnesty kiểm toán cách For You hoạt động với tài khoản mô phỏng người dùng 13 tuổi. Khi tài khoản thể hiện sự quan tâm đến nội dung sức khỏe tinh thần, hệ thống ngày càng đề xuất nhiều video cùng chủ đề, trong đó có nội dung liên quan trầm cảm, tự làm hại bản thân và tự tử, bao gồm nội dung có khả năng gây hại hoặc lãng mạn hóa các trạng thái này. Amnesty gọi hiện tượng này là “rabbit hole effect”. Đây là kết quả kiểm toán thuật toán và bằng chứng về nguy cơ khuếch đại nội dung, không phải bằng chứng nghiên cứu đã chứng minh một người dùng cụ thể bị tổn hại sức khỏe do TikTok. |
+| 5. Số liệu có nguồn | [1] Nghiên cứu sử dụng các tài khoản tự động mô phỏng người dùng 13 tuổi ở Mỹ và Kenya; báo cáo mô tả thiết kế gồm 40 tài khoản và các nhóm hành vi khác nhau. Không phải toàn bộ tài khoản hoàn thành mọi phiên thử nghiệm. <br> [1] Sau khoảng 5–6 giờ sử dụng tích lũy, gần một nửa video được đề xuất cho nhóm tài khoản thể hiện sự quan tâm đến sức khỏe tinh thần thuộc nhóm nội dung liên quan sức khỏe tinh thần và có khả năng gây hại; tỷ lệ được báo cáo cao khoảng 10 lần so với nhóm tài khoản đối chứng không thể hiện sự quan tâm đó. <br> [1] Trong mẫu 540 video được đánh giá thủ công, tỷ lệ video được phân loại là có khả năng gây hại tăng từ khoảng 17% ở ngày đầu lên khoảng 44% ở ngày thứ 10. Đây là tỷ lệ trong mẫu video thử nghiệm, không phải tỷ lệ trên toàn bộ TikTok. <br> [1] Báo cáo mô tả thử nghiệm thủ công cho thấy một số tài khoản có thể được dẫn vào luồng nội dung tập trung vào sức khỏe tinh thần trong thời gian ngắn; cần xem đúng phần phương pháp và mẫu tương ứng trong báo cáo trước khi dùng con số thời gian cụ thể. |
+| 6. Nguồn | [1] Amnesty International, “Driven into the Darkness: How TikTok’s ‘For You’ Feed Encourages Self-Harm and Suicidal Ideation”, 07/11/2023, POL 40/7350/2023. https://www.amnesty.org/en/documents/pol40/7350/2023/en/ <br> [2] Amnesty International, “TikTok’s ‘For You’ feed risks pushing children and young people towards harmful mental health content”, 07/11/2023. https://www.amnesty.org/en/latest/news/2023/11/tiktok-risks-pushing-children-towards-harmful-content/ |
+| 7. Phân biệt bằng chứng và nhận định | **Đã xác nhận:** Amnesty cùng các đối tác đã kiểm toán luồng For You bằng tài khoản mô phỏng người dùng 13 tuổi. Báo cáo ghi nhận tài khoản thể hiện sự quan tâm đến sức khỏe tinh thần nhận được tỷ lệ cao hơn các video liên quan chủ đề này và có khả năng gây hại; mẫu 540 video được đánh giá thủ công có tỷ lệ nội dung được phân loại có khả năng gây hại tăng từ khoảng 17% lên 44% qua giai đoạn thử nghiệm được mô tả. <br> **Nhận định của tôi:** Cơ chế cá nhân hóa dựa trên tín hiệu tương tác có thể tạo vòng lặp đề xuất, khiến người trẻ dễ tiếp xúc lặp lại với nội dung tiêu cực. Với người vốn đang gặp khó khăn về sức khỏe tinh thần, tiếp xúc lặp lại có thể làm tăng nguy cơ ảnh hưởng tâm lý. Đây là nhận định về nguy cơ, không phải kết luận nhân quả đã được chứng minh. <br> **Chưa có bằng chứng:** Nghiên cứu không xác định tỷ lệ người dùng TikTok thực tế trên toàn cầu bị ảnh hưởng, không chứng minh thuật toán trực tiếp gây ra trầm cảm hoặc hành vi tự làm hại bản thân ở một cá nhân cụ thể, và không đo được tác động lâm sàng lâu dài của các video được đề xuất. |
 
 ## Harm Map Worksheet
 
 | Trường | Phân tích của tôi |
 |---|---|
-| 1. High risk moment | <!-- Điền --> |
-| 2. Stakeholder bị ảnh hưởng | <!-- Điền --> |
-| 3. Failure mode | <!-- Điền: kiểu lỗi trong 8 kiểu + căn cứ --> |
-| 4. Layer bắt đầu lỗi | <!-- Điền: lớp + căn cứ, hoặc "Chưa đủ dữ liệu. Giả thuyết: …" --> |
-| 5. Harm xảy ra là gì? | <!-- Điền: tổn hại với từng bên; đã xảy ra hay nguy cơ --> |
-| 6. Harm lens | <!-- Điền --> |
-| 7. Severity | <!-- Điền, hoặc: Chưa đủ dữ liệu để đánh giá --> |
-| 8. Scale | <!-- Điền, hoặc: Chưa đủ dữ liệu để đánh giá --> |
-| 9. Probability | <!-- Điền, hoặc: Chưa đủ dữ liệu để đánh giá --> |
-| 10. Frequency | <!-- Điền, hoặc: Chưa đủ dữ liệu để đánh giá --> |
-| 11. Vì sao? | <!-- Điền: lý do cho các mức ở trường 7–10, dẫn về nguồn --> |
+| 1. High risk moment | Khi người dùng trẻ xem hoặc tương tác với video về sức khỏe tinh thần và For You bắt đầu đề xuất liên tục nội dung cùng chủ đề, bao gồm video có khả năng gây hại hoặc lãng mạn hóa trầm cảm, tự làm hại bản thân và tự tử. |
+| 2. Stakeholder bị ảnh hưởng | **Trẻ em và thanh thiếu niên:** nhóm trực tiếp tiếp xúc với nội dung, đặc biệt người đang có khó khăn về sức khỏe tinh thần. **Phụ huynh/người chăm sóc:** có thể không biết mức độ và loại nội dung con đang tiếp xúc, đồng thời phải gánh trách nhiệm hỗ trợ. **Nhà sáng tạo nội dung và cộng đồng hỗ trợ sức khỏe tinh thần:** có thể bị nội dung sai lệch hoặc gây hại lấn át nội dung hỗ trợ có trách nhiệm. **TikTok:** chịu rủi ro về niềm tin, uy tín và trách nhiệm bảo vệ người dùng trẻ. |
+| 3. Failure mode | **Harmful advice / harmful content – nhãn gần nhất trong 8 kiểu lỗi của Lab.** Nội dung do người dùng tạo ra, không phải TikTok nhất thiết tạo ra lời khuyên. Vấn đề là hệ thống đề xuất khuếch đại nội dung có khả năng gây hại. Ghi rõ đây là nhãn gần nhất; bản chất cụ thể là harmful content amplification. Căn cứ: kết quả kiểm toán Amnesty về các video có khả năng gây hại được đề xuất trong luồng For You. |
+| 4. Layer bắt đầu lỗi | **Model / recommendation ranking – có bằng chứng về hành vi đầu ra:** hệ thống đề xuất ngày càng tập trung vào nội dung người dùng đã thể hiện quan tâm. **Safety system – giả thuyết về lớp góp phần:** cơ chế bảo vệ người dùng trẻ và ngăn nội dung có nguy cơ cao được đề xuất lặp lại có thể chưa đủ hiệu quả. Báo cáo không công bố kiến trúc nội bộ để xác định chính xác thành phần kỹ thuật gây ra kết quả. |
+| 5. Harm xảy ra là gì? | **Người trẻ:** có nguy cơ tiếp xúc lặp lại với nội dung tiêu cực, bình thường hóa suy nghĩ trầm cảm hoặc hành vi tự làm hại bản thân. Đây là nguy cơ, không phải hậu quả lâm sàng được chứng minh trong thử nghiệm. **Phụ huynh/người chăm sóc:** có thể khó nhận biết và kiểm soát luồng nội dung con tiếp xúc; đây là suy luận về gánh nặng giám sát. **Cộng đồng:** nội dung gây hại có thể lấn át thông tin hỗ trợ và tạo môi trường trực tuyến kém an toàn. **TikTok:** nguy cơ mất niềm tin và phải giải trình về bảo vệ trẻ em. |
+| 6. Harm lens | Psychological / mental health harm; children's rights; physical injury risk nếu nội dung dẫn tới hành vi tự làm hại bản thân; misinformation nếu video đưa thông tin sức khỏe sai. |
+| 7. Severity | **Cao về hậu quả tiềm tàng.** Báo cáo mô tả nội dung liên quan tự làm hại bản thân và tự tử được đề xuất cho tài khoản mô phỏng trẻ 13 tuổi. Đây là căn cứ về mức độ nghiêm trọng của loại nội dung và nhóm tuổi, không chứng minh người tham gia thử nghiệm đã bị tổn hại lâm sàng. [1] |
+| 8. Scale | Chưa đủ dữ liệu để đánh giá số người dùng thực tế bị ảnh hưởng trên toàn nền tảng. Số tài khoản mô phỏng và số video trong mẫu kiểm toán không thể thay thế số người bị hại thực tế. |
+| 9. Probability | Chưa đủ dữ liệu để đánh giá xác suất một người dùng thực tế bị tổn hại sức khỏe tinh thần. Thử nghiệm chứng minh nội dung có khả năng gây hại được đề xuất trong điều kiện thử nghiệm, không đo xác suất hậu quả lâm sàng. |
+| 10. Frequency | **Có bằng chứng về tần suất nội dung trong mẫu thử nghiệm:** tỷ lệ video có khả năng gây hại trong mẫu 540 video được đánh giá thủ công tăng từ khoảng 17% ngày đầu lên khoảng 44% ngày thứ 10. Đây là tỷ lệ nội dung trong mẫu, không phải tần suất tổn hại ở người dùng. [1] |
+| 11. Vì sao? | **Severity:** căn cứ vào nội dung liên quan tự làm hại bản thân và tự tử được đề xuất cho tài khoản mô phỏng trẻ 13 tuổi. **Scale:** không có số liệu đại diện về số người dùng thực tế bị ảnh hưởng. **Probability:** không có tỷ lệ người dùng thực tế bị tổn hại lâm sàng. **Frequency:** có tỷ lệ video trong mẫu kiểm toán theo ngày, nhưng không có tần suất tổn hại thực tế. [1] |
+
+## Giới hạn bằng chứng
+
+- Đây là kiểm toán bằng tài khoản mô phỏng, không phải khảo sát đại diện cho toàn bộ người dùng TikTok.
+- Tỷ lệ 17% và 44% là tỷ lệ video được phân loại trong mẫu 540 video, không phải tỷ lệ người dùng bị tổn hại.
+- Tỷ lệ “gần một nửa” và “khoảng 10 lần” cần được đọc cùng định nghĩa nhóm nội dung và nhóm đối chứng trong báo cáo.
+- Không suy luận quan hệ nhân quả giữa việc xem video và chẩn đoán sức khỏe tâm thần.
