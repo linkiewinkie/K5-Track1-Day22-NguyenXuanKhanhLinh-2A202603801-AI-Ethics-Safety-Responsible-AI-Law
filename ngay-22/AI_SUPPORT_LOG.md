@@ -1,7 +1,24 @@
 # Nhật ký hỗ trợ AI
 
-Ghi rõ việc AI làm, bạn làm và bạn đã kiểm lại thế nào. Không dùng AI thì thay bảng bằng dòng `Không dùng AI trong bài này.` Xem [hướng dẫn](../docs/07-submission.md#ai-log).
+**Cách sử dụng AI:** AI hỗ trợ ở khâu tìm ý tưởng case và nghiên cứu nguồn/bằng chứng. Tôi tự viết phần phân tích, đánh giá rủi ro và Harm Map; các gợi ý, đường dẫn và số liệu do AI cung cấp chỉ là đầu mối để tôi mở nguồn gốc và kiểm tra, không được xem là bằng chứng nếu chưa đối chiếu.
 
 | Việc | AI làm gì? | Bạn làm gì? | Đã kiểm lại và sửa thế nào? |
 |---|---|---|---|
-| <!-- Điền --> | | | |
+| Liệt kê và tìm case | Gợi ý danh sách các sự cố liên quan đến hệ thống đề xuất và kiểm duyệt nội dung trong ngành Media / News / Social / Political Assistant; đề xuất các hướng case có thể nghiên cứu, kèm từ khóa và tổ chức liên quan. | Tôi xem xét danh sách, chọn các sự kiện phù hợp với phạm vi ngành và quyết định đưa TikTok, Meta (Israel–Palestine) và Facebook Myanmar vào bài. Tôi tự xác định góc phân tích cho từng case. | Kiểm tra từng case có phải sự kiện riêng, có liên quan đến hệ thống AI/thuật toán và có nguồn công khai đủ tin cậy hay không. Không gộp các bài viết khác nhau về cùng một sự kiện thành nhiều case. |
+| Tìm nguồn và số liệu cho case 1 – TikTok (2023) | Tìm và gợi ý báo cáo Amnesty International “Driven into the Darkness” cùng các số liệu có thể kiểm tra, như 40 tài khoản mô phỏng, mẫu 540 video, tỷ lệ 27%, và mức 17%–44% giữa phiên đầu và phiên thứ mười. | Tôi mở báo cáo gốc, chọn số liệu phù hợp và tự viết Brief Case, phần phân biệt bằng chứng/nhận định và Harm Map. | Đối chiếu số liệu với báo cáo gốc; ghi rõ đây là tài khoản mô phỏng và mẫu video trong thử nghiệm, không đại diện toàn bộ người dùng TikTok. Phân biệt tỷ lệ video có khả năng gây hại với tỷ lệ người dùng bị tổn hại; không suy diễn quan hệ nhân quả lâm sàng. |
+| Tìm nguồn và số liệu cho case 2 – Meta Israel–Palestine (2021) | Tìm và gợi ý báo cáo thẩm định nhân quyền của BSR, công bố năm 2022, cùng các phát hiện về over-enforcement, under-enforcement và áp lực xử lý tăng tới 10 lần vào ngày cao điểm. | Tôi đọc báo cáo, tự viết phân tích về hai chiều sai sót kiểm duyệt và các nhóm stakeholder bị ảnh hưởng. | Kiểm tra ngữ cảnh của con số “10 lần”: đây là mức tăng khối lượng case cần xử lý, không phải tỷ lệ lỗi tăng 10 lần. Giữ rõ giới hạn dữ liệu theo ngôn ngữ và không diễn giải báo cáo thành kết luận Meta cố ý phân biệt đối xử. |
+| Tìm nguồn và số liệu cho case 3 – Facebook Myanmar (2021) | Tìm và gợi ý điều tra của Global Witness và thông tin cập nhật chính thức của Meta về Myanmar; cung cấp các số liệu cần kiểm tra như 1 tài khoản thử nghiệm, 5 trang được đề xuất, 3/5 trang có nội dung vi phạm và gần 90.000 follower cộng lại. | Tôi mở nguồn, tự viết phân tích về thuật toán Related Pages, stakeholder, failure mode, harm lens và giới hạn của thử nghiệm. | Đối chiếu mẫu số và phạm vi: 3/5 chỉ là kết quả của thử nghiệm nhỏ; gần 90.000 là tổng follower của các trang, không phải số người đã xem hoặc bị ảnh hưởng. Phân biệt ngày thử nghiệm với ngày chính sách Myanmar được cập nhật; không khẳng định thuật toán trực tiếp gây ra bạo lực. |
+| Viết phân tích và đánh giá rủi ro | AI hỗ trợ giải thích thuật ngữ hoặc gợi ý cách tìm bằng chứng khi cần; không thay tôi quyết định kết luận phân tích. | Tôi tự viết nhận định, xác định stakeholder, harm lens, failure mode, layer và đánh giá Severity, Scale, Probability, Frequency trong từng Harm Map. | Chỉ giữ mức đánh giá có căn cứ từ nguồn. Khi nguồn không có dữ liệu đại diện hoặc không đo được đại lượng cần đánh giá, tôi ghi “Chưa đủ dữ liệu để đánh giá” thay vì tự tạo số liệu. Tôi tách rõ điều nguồn xác nhận, nhận định của tôi và điều chưa có bằng chứng. |
+
+## Nguồn chính được AI gợi ý để tôi kiểm tra
+
+1. **TikTok:** Amnesty International, *Driven into the Darkness: How TikTok’s “For You” Feed Encourages Self-Harm and Suicidal Ideation*, 07/11/2023.  
+   https://www.amnesty.org/en/documents/pol40/7350/2023/en/
+2. **Meta – Israel–Palestine:** Business for Social Responsibility (BSR), *Human Rights Due Diligence of Meta’s Impacts in Israel and Palestine in May 2021*, 22/09/2022.  
+   https://www.business-humanrights.org/en/latest-news/bsr-human-rights-due-diligence-of-metas-impacts-in-israel-and-palestine-in-may-2021/
+3. **Facebook Myanmar:** Global Witness, *Algorithm of harm: Facebook amplified Myanmar military propaganda following coup*, 23/06/2021.  
+   https://globalwitness.org/en/campaigns/digital-threats/algorithm-of-harm-facebook-amplified-myanmar-military-propaganda-following-coup/
+4. **Bối cảnh chính sách Myanmar:** Meta, *An Update on the Situation in Myanmar*, cập nhật 24/02/2021 và 14/04/2021.  
+   https://about.fb.com/news/2021/02/an-update-on-myanmar/
+
+**Nguyên tắc kiểm chứng:** Tôi chịu trách nhiệm mở các đường dẫn, đối chiếu số liệu với đúng báo cáo gốc và giữ nguyên giới hạn của phương pháp nghiên cứu. Nếu không tìm thấy số liệu trong nguồn, nguồn không hỗ trợ nhận định, hoặc số liệu không thể kiểm tra, tôi phải sửa/bỏ nội dung đó hoặc ghi rõ “Chưa đủ dữ liệu để đánh giá”.
